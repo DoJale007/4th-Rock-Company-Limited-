@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fourth Rock Company Ltd | Japanese Cars &amp; Auto Parts</title>
+    <meta name="description"
+        content="Your trusted dealer in quality Japanese cars and auto parts. We source, ship, clear, and deliver vehicles directly to you with transparent pricing." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet" />
+    
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+    
+</head>
+
+<body>
+
+    <!-- ===== NAVBAR ===== -->
+    <header class="navbar" id="navbar">
+        <div class="container navbar-inner">
+            <div class="logo">
+                <a href="#home">
+                    <span class="logo-first">FOURTH</span>
+                    <span class="logo-second">ROCK</span>
+                </a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#why-us">Why Us</a></li>
+                <li><a href="#process">Process</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-cta"><a href="#contact">Get a Quote</a></div>
+            <button class="mobile-toggle" id="mobileToggle" aria-label="Open menu">
+                <i data-lucide="menu" style="width:24px;height:24px"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- ===== MOBILE MENU ===== -->
+    <div class="mobile-overlay" id="mobileMenu">
+        <div class="mobile-overlay-backdrop" id="mobileBackdrop"></div>
+        <div class="mobile-drawer">
+            <div class="drawer-header">
+                <div class="logo">
+                    <span class="logo-first">FOURTH</span>
+                    <span class="logo-second">ROCK</span>
+                </div>
+                <button class="drawer-close" id="mobileClose" aria-label="Close menu">
+                    <i data-lucide="x" style="width:20px;height:20px"></i>
+                </button>
+            </div>
+            <nav class="drawer-nav">
+                <a href="#home">Home <i data-lucide="chevron-right"
+                        style="width:16px;height:16px;color:var(--muted)"></i></a>
+                <a href="#why-us">Why Us <i data-lucide="chevron-right"
+                        style="width:16px;height:16px;color:var(--muted)"></i></a>
+                <a href="#process">Process <i data-lucide="chevron-right"
+                        style="width:16px;height:16px;color:var(--muted)"></i></a>
+                <a href="#services">Services <i data-lucide="chevron-right"
+                        style="width:16px;height:16px;color:var(--muted)"></i></a>
+                <a href="#contact">Contact <i data-lucide="chevron-right"
+                        style="width:16px;height:16px;color:var(--muted)"></i></a>
+            </nav>
+            <div class="drawer-footer">
+                <a href="#contact">Get a Quote</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="home">
+        <div class="hero-bg">
+            <img src="images/hero2.jpg" alt="Japanese cars at shipping port" />
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="container">
+            <div class="hero-content">
+                <span class="hero-badge">Dealers in Japanese Cars &amp; Auto Parts</span>
+                <h1 class="hero-title">Your Trusted<br /><span class="accent">Japanese Car</span><br />Partner</h1>
+                <p class="hero-desc">We source, ship, clear, and deliver quality Japanese vehicles and auto parts
+                    directly to you — with transparent pricing every step of the way.</p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn-primary">Request a Car <i data-lucide="send"
+                            style="width:16px;height:16px"></i></a>
+                    <a href="#process" class="btn-outline">How It Works</a>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-mouse">
+                <div class="scroll-dot"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== TRUST BAR ===== -->
+    <section class="trust-bar">
+        <div class="trust-card fade-in">
+            <div class="trust-grid">
+                <div class="trust-item">
+                    <div class="trust-value">500+</div>
+                    <div class="trust-label">Cars Delivered</div>
+                </div>
+                <div class="trust-item">
+                    <div class="trust-value">10+</div>
+                    <div class="trust-label">Years Experience</div>
+                </div>
+                <div class="trust-item">
+                    <div class="trust-value">Japan → Ghana</div>
+                    <div class="trust-label">Direct Route</div>
+                </div>
+                <div class="trust-item">
+                    <div class="trust-value">100%</div>
+                    <div class="trust-label">Transparent Pricing</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== WHY CHOOSE US ===== -->
+    <section class="why-us" id="why-us">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="section-label">Why Choose Us</span>
+                <h2 class="section-title">Built on Trust</h2>
+                <p class="section-subtitle">We stand by four core principles that define every transaction and
+                    relationship we build.</p>
+            </div>
+            <div class="why-grid">
+                <div class="why-card fade-in" style="transition-delay:0s">
+                    <div class="why-icon"><i data-lucide="shield-check" style="width:24px;height:24px"></i></div>
+                    <h3>Safe</h3>
+                    <p>Every vehicle is thoroughly inspected before shipping. Your investment is protected at every
+                        stage.</p>
+                </div>
+                <div class="why-card fade-in" style="transition-delay:0.1s">
+                    <div class="why-icon"><i data-lucide="zap" style="width:24px;height:24px"></i></div>
+                    <h3>Fast</h3>
+                    <p>Expedited shipping options get your car from Japan to your doorstep in the shortest time
+                        possible.</p>
+                </div>
+                <div class="why-card fade-in" style="transition-delay:0.2s">
+                    <div class="why-icon"><i data-lucide="compass" style="width:24px;height:24px"></i></div>
+                    <h3>Direct</h3>
+                    <p>No middlemen. We deal directly with Japanese auctions and exporters for the best deals.</p>
+                </div>
+                <div class="why-card fade-in" style="transition-delay:0.3s">
+                    <div class="why-icon"><i data-lucide="award" style="width:24px;height:24px"></i></div>
+                    <h3>Reliable</h3>
+                    <p>A proven track record of delivering quality vehicles on time, every time. Our reputation speaks
+                        for itself.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== HOW IT WORKS ===== -->
+    <section class="how-it-works" id="process">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="section-label">How It Works</span>
+                <h2 class="section-title">Four Simple Steps</h2>
+                <p class="section-subtitle">From request to delivery — a seamless process designed around your
+                    convenience.</p>
+            </div>
+            <div class="how-grid">
+                <div class="how-card fade-in" style="transition-delay:0s">
+                    <span class="how-number">01</span>
+                    <div class="how-icon-box"><i data-lucide="search" style="width:20px;height:20px"></i></div>
+                    <h3>You Request</h3>
+                    <p>Tell us the make, model, and specifications of the vehicle you want. We listen to every detail.
+                    </p>
+                </div>
+                <div class="how-card fade-in" style="transition-delay:0.12s">
+                    <span class="how-number">02</span>
+                    <div class="how-icon-box"><i data-lucide="ship" style="width:20px;height:20px"></i></div>
+                    <h3>We Source &amp; Ship</h3>
+                    <p>We find your exact car from trusted Japanese auctions and arrange secure international shipping.
+                    </p>
+                </div>
+                <div class="how-card fade-in" style="transition-delay:0.24s">
+                    <span class="how-number">03</span>
+                    <div class="how-icon-box"><i data-lucide="file-check" style="width:20px;height:20px"></i></div>
+                    <h3>We Clear &amp; Deliver</h3>
+                    <p>Our team handles all customs clearance and import documentation so you don't have to worry.</p>
+                </div>
+                <div class="how-card fade-in" style="transition-delay:0.36s">
+                    <span class="how-number">04</span>
+                    <div class="how-icon-box"><i data-lucide="truck" style="width:20px;height:20px"></i></div>
+                    <h3>Transparent Pricing</h3>
+                    <p>No hidden fees. You see the full cost breakdown upfront — from purchase to final delivery.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== SERVICES ===== -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="services-grid">
+                <div class="services-image fade-in from-left">
+                    <img src="images/shipping 2.jpg" alt="Car carrier truck with Japanese vehicles" />
+                    <div class="services-image-overlay"></div>
+                    <div class="services-image-text">
+                        <p class="label">End-to-End Service</p>
+                        <h3>Japan to Your Doorstep</h3>
+                    </div>
+                </div>
+                <div>
+                    <div class="fade-in from-right" style="margin-bottom:0.5rem">
+                        <span class="section-label">Our Services</span>
+                        <h2 class="section-title">Everything You Need</h2>
+                    </div>
+                    <div class="service-cards">
+                        <div class="service-card fade-in from-right" style="transition-delay:0.1s">
+                            <div class="service-card-icon"><i data-lucide="search" style="width:24px;height:24px"></i>
+                            </div>
+                            <div>
+                                <h3>Vehicle Sourcing</h3>
+                                <p>Access thousands of vehicles from Japan's top auction houses. We find exactly what
+                                    you're looking for — from sedans to SUVs, trucks to buses.</p>
+                            </div>
+                        </div>
+                        <div class="service-card fade-in from-right" style="transition-delay:0.2s">
+                            <div class="service-card-icon"><i data-lucide="ship" style="width:24px;height:24px"></i>
+                            </div>
+                            <div>
+                                <h3>Shipping &amp; Logistics</h3>
+                                <p>End-to-end international shipping handled with care. Your vehicle travels securely
+                                    via RoRo or container from Japan to your destination.</p>
+                            </div>
+                        </div>
+                        <div class="service-card fade-in from-right" style="transition-delay:0.3s">
+                            <div class="service-card-icon"><i data-lucide="file-check"
+                                    style="width:24px;height:24px"></i></div>
+                            <div>
+                                <h3>Clearing Services</h3>
+                                <p>Navigating customs doesn't have to be complicated. We handle all import
+                                    documentation, duties, and clearance on your behalf.</p>
+                            </div>
+                        </div>
+                        <div class="service-card fade-in from-right" style="transition-delay:0.4s">
+                            <div class="service-card-icon"><i data-lucide="truck" style="width:24px;height:24px"></i>
+                            </div>
+                            <div>
+                                <h3>Auto Parts</h3>
+                                <p>Need genuine Japanese auto parts? We source and ship quality OEM and aftermarket
+                                    parts for all major Japanese vehicle brands.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CTA BANNER ===== -->
+    <section class="cta-banner">
+        <div class="cta-banner-bg">
+            <img src="images/delivery1.jpg" alt="Car being delivered" />
+            <div class="cta-banner-overlay"></div>
+        </div>
+        <div class="cta-banner-content fade-in">
+            <span class="section-label">Ready to Get Started?</span>
+            <h2>Find Your Perfect<br /><span class="accent">Japanese Car</span> Today</h2>
+            <p>Whether it's a Toyota, Honda, Nissan, or any Japanese brand — we make the process simple, transparent,
+                and reliable.</p>
+            <a href="#contact" class="btn-primary">Contact Us Now <i data-lucide="send"
+                    style="width:16px;height:16px"></i></a>
+        </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="section-label">Get In Touch</span>
+                <h2 class="section-title">Contact Us</h2>
+                <p class="section-subtitle">Ready to import your dream car? Reach out and we'll get back to you within
+                    24 hours.</p>
+            </div>
+            <div class="contact-grid">
+                <div class="fade-in from-left">
+                    <div class="contact-form-card">
+                        <form id="contactForm">
+                            <div class="form-grid">
+                                <div class="form-row"
+                                    style="display:grid;grid-template-columns:repeat(2,1fr);gap:1.25rem">
+                                    <div class="form-group">
+                                        <label for="name">Full Name</label>
+                                        <input type="text" id="name" name="name" placeholder="Israel Jale" required />
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="phone">Phone Number</label>
+                                        <input type="tel" id="phone" name="phone" placeholder="+233 123 456 789"
+                                            required />
+                                    </div>
+                                </div>
+                                <div class="form-group">
+                                    <label for="email">Email Address</label>
+                                    <input type="email" id="email" name="email" placeholder="geojale@example.com" />
+                                </div>
+                                <div class="form-group">
+                                    <label for="message">Your Message</label>
+                                    <textarea id="message" name="message" rows="4"
+                                        placeholder="Tell us about the car you're looking for..." required></textarea>
+                                </div>
+                                <button type="submit" class="btn-submit" id="submitBtn">
+                                    <span id="submitText">Send Message</span>
+                                    <i data-lucide="send" style="width:20px;height:16px" id="submitIcon"></i>
+                                </button>
+                            </div>
+                        </form>
+                        <div class="form-success" id="formSuccess">
+                            <div class="form-success-icon">
+                                <i data-lucide="shield-check" style="width:32px;height:32px"></i>
+                            </div>
+                            <h3>Message Sent!</h3>
+                            <p>Thank you for reaching out. We'll get back to you soon.</p>
+                            <button class="btn-reset" id="resetBtn">Send Another Message</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="fade-in from-right">
+                    <div class="contact-info">
+                        <div class="contact-card">
+                            <div class="contact-card-header">
+                                <div class="contact-card-icon"><i data-lucide="phone"
+                                        style="width:20px;height:20px"></i></div>
+                                <h3>Call Us</h3>
+                            </div>
+                            <a href="tel:+817053498458">+81 705 349 8458</a>
+                            <a href="tel:+233244975169">+233 244 975 169</a>
+                            <a href="tel:+233558490530">+233 558 490 530</a>
+                            <a href="tel:+233598330593">+233 598 330 593</a>
+                        </div>
+                        <div class="contact-card">
+                            <div class="contact-card-header">
+                                <div class="contact-card-icon"><i data-lucide="mail" style="width:20px;height:20px"></i>
+                                </div>
+                                <h3>Email Us</h3>
+                            </div>
+                            <a href="mailto:fourthrock444@gmail.com">fourthrock444@gmail.com</a>
+                        </div>
+                        <div class="contact-card">
+                            <div class="contact-card-header">
+                                <div class="contact-card-icon"><i data-lucide="facebook"
+                                        style="width:20px;height:20px"></i></div>
+                                <h3>Follow Us</h3>
+                            </div>
+                            <a href="https://facebook.com/FourthRockCompanyLimited" target="_blank"
+                                rel="noopener noreferrer">Facebook — Fourth Rock Company Limited</a>
+                            <a href="https://tiktok.com/@FourthrockCompanyLimited" target="_blank"
+                                rel="noopener noreferrer">TikTok — Fourthrock Company Limited</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <span class="logo-first">FOURTH</span>
+                        <span class="logo-second">ROCK</span>
+                    </div>
+                    <p>Fourth Rock Company Limited — your trusted partner for Japanese cars and auto parts. Sourcing,
+                        shipping, clearing, and delivering since day one.</p>
+                </div>
+                <div>
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#why-us">Why Us</a></li>
+                        <li><a href="#process">Process</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#services">Vehicle Sourcing</a></li>
+                        <li><a href="#services">Shipping &amp; Logistics</a></li>
+                        <li><a href="#services">Clearing Services</a></li>
+                        <li><a href="#services">Auto Parts</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact</h4>
+                    <a href="tel:+233244975169"><i data-lucide="phone" style="width:14px;height:14px"></i> +233 244 975
+                        169</a>
+                    <a href="mailto:fourthrock444@gmail.com"><i data-lucide="mail" style="width:14px;height:14px"></i>
+                        fourthrock444@gmail.com</a>
+                    <a href="https://facebook.com/FourthRockCompanyLimited" target="_blank" rel="noopener noreferrer"><i
+                            data-lucide="facebook" style="width:14px;height:14px"></i> Facebook</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Fourth Rock Company Limited. All rights reserved.</p>
+                <p>Dealers in Japanese Cars &amp; Auto Parts</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===== JAVASCRIPT ===== -->
+    <script src="script.js"></script>
+</body>
+
+</html>
